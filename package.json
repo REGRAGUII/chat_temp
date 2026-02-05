@@ -1,0 +1,43 @@
+{
+  "name": "ft-transcendence-chat",
+  "version": "1.0.0",
+  "private": true,
+
+  "scripts": {
+    "start":            "nest start",
+    "start:dev":        "nest start --watch",
+    "build":            "nest build",
+    "prisma:generate":  "prisma generate",
+    "prisma:migrate":   "prisma migrate dev",
+    "seed":             "ts-node prisma/seed.ts"
+  },
+
+  "nest": {
+    "entryFile": "main",
+    "sourceRoot": "src"
+  },
+
+  "prisma": {
+    "seed": "ts-node prisma/seed.ts"
+  },
+
+  "dependencies": {
+    "@nestjs/common":              "^10.0.0",
+    "@nestjs/core":                "^10.0.0",
+    "@nestjs/platform-express":    "^10.0.0",
+    "@nestjs/websockets":          "^10.0.0",
+    "@nestjs/platform-socket.io":  "^10.0.0",
+    "@prisma/client":              "^5.0.0",
+    "prisma":                      "^5.0.0",
+    "socket.io":                   "^4.5.4",
+    "bcryptjs":                    "^2.4.3",
+    "reflect-metadata":            "^0.1.13"
+  },
+
+  "devDependencies": {
+    "@nestjs/cli":   "^10.0.0",
+    "@types/node":   "^20.0.0",
+    "typescript":    "^5.0.0",
+    "ts-node":       "^10.1.0"
+  }
+}
